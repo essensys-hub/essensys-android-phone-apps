@@ -80,7 +80,7 @@ class SupportFlowTest {
 
         assertEquals(Intent.ACTION_SEND, intent.action)
         assertEquals("application/zip", intent.type)
-        assertEquals(listOf("support_essensys@rhinosys.fr"), intent.getStringArrayExtra(Intent.EXTRA_EMAIL)?.toList())
+        assertEquals(listOf("support@essensys.fr"), intent.getStringArrayExtra(Intent.EXTRA_EMAIL)?.toList())
         assertEquals("Support Essensys — test", intent.getStringExtra(Intent.EXTRA_SUBJECT))
         assertEquals("Résumé", intent.getStringExtra(Intent.EXTRA_TEXT))
         @Suppress("DEPRECATION") val uri = intent.getParcelableExtra<Uri>(Intent.EXTRA_STREAM)
