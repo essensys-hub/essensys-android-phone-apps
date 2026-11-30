@@ -18,7 +18,7 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // Destinataire du bouton Support (app-support-bundle-2026-10-013).
-        buildConfigField("String", "SUPPORT_EMAIL", "\"support_essensys@rhinosys.fr\"")
+        buildConfigField("String", "SUPPORT_EMAIL", "\"support@essensys.fr\"")
     }
 
     // Signature release (design D9) : keystore hors dépôt (SOPS essensys-ansible/secrets/cloud/android-release.sops.yaml),

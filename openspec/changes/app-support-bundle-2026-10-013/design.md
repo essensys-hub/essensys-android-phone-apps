@@ -28,7 +28,7 @@ Une coroutine par test, chacune sous `withTimeout` (8 s ; 25 s au total). DNS pa
 `java.util.zip.ZipOutputStream` dans `cacheDir/support/`, nom selon la spec. `resume.txt` est le même texte que le résumé affiché. Les anciens bundles sont supprimés à chaque nouvelle génération.
 
 ### D4 — Email : `ACTION_SEND` avec sélecteur `mailto:`
-`Intent(ACTION_SEND)` de type `application/zip` avec `EXTRA_EMAIL`, `EXTRA_SUBJECT`, `EXTRA_TEXT`, `EXTRA_STREAM` (URI `FileProvider`, `FLAG_GRANT_READ_URI_PERMISSION`) et `selector = Intent(ACTION_SENDTO, "mailto:")` pour ne proposer que les applis email. Si `resolveActivity` ne trouve rien, repli sur `Intent.createChooser` sans sélecteur. Adresse dans `BuildConfig.SUPPORT_EMAIL` (`support_essensys@rhinosys.fr`).
+`Intent(ACTION_SEND)` de type `application/zip` avec `EXTRA_EMAIL`, `EXTRA_SUBJECT`, `EXTRA_TEXT`, `EXTRA_STREAM` (URI `FileProvider`, `FLAG_GRANT_READ_URI_PERMISSION`) et `selector = Intent(ACTION_SENDTO, "mailto:")` pour ne proposer que les applis email. Si `resolveActivity` ne trouve rien, repli sur `Intent.createChooser` sans sélecteur. Adresse dans `BuildConfig.SUPPORT_EMAIL` (`support@essensys.fr`).
 
 ### D5 — Écran Support
 Écran poussé (`Feature.SUPPORT`) depuis Réglages et depuis l'écran de connexion : liste des tests avec leur statut au fil de l'eau, puis bouton « Envoyer au support » et « Relancer ». Accessible en release.
